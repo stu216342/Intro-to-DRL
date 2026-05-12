@@ -1,0 +1,3 @@
+_target_: torchrl.record.loggers.tensorboard.TensorboardLogger
+exp_name: ${hydra:job.name}
+log_dir: null

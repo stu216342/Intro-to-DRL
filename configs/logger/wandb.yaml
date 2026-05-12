@@ -1,0 +1,4 @@
+_target_: torchrl.record.loggers.wandb.WandbLogger
+exp_name: ${hydra:job.name}
+project: torchrl-hydra-template
+offline: false
